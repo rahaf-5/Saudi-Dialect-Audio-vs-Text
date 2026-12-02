@@ -4,7 +4,7 @@
 |---|---:|---:|---:|---:|
 | GPT-Audio-1.5 | 387/526 | 73.57% | 281/526 | 53.42% |
 | Gemini-3.1-Flash-Lite | 450/526 | 85.55% | 246/526 | 46.77% |
-| Qwen2.5-Omni-7B | 261/526 | 49.62% | 164/526 | 31.18% |
+| Qwen2.5-7B | 261/526 | 49.62% | 164/526 | 31.18% |
 
 All reported accuracy values represent overall task
 accuracy, calculated using the complete set of
